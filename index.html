@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Event App</title>
+
+  <link rel="manifest" href="manifest.json">
+  <link rel="icon" href="icon.png">
+
+  <meta name="theme-color" content="#5B86E5">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+</head>
+
+<body>
+
+<script>
+  // Redirect to Streamlit app
+  window.location.href = "https://test-file-bgn3wsal3nyhtpcbgptd2s.streamlit.app/";
+</script>
+
+<script>
+  // Register Service Worker
+  if ('serviceWorker' in navigator) {
+    navigator.serviceWorker.register('service-worker.js')
+      .then(() => console.log("Service Worker Registered"));
+  }
+</script>
+
+</body>
+</html>
